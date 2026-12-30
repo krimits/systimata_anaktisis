@@ -1,0 +1,15 @@
+# Συλλογή IR2026 και αρχεία WordNet: δεν ανεβαίνουν
+documents.jsonl
+queries.jsonl
+qrels.txt
+*.pl
+
+# Παράγονται από τα notebooks
+runs/
+fig_*.png
+.ipynb_checkpoints/
+
+# Αναφορές και πακέτα παράδοσης (περιέχουν προσωπικά στοιχεία)
+*report*.pdf
+*report*.docx
+*.zip
