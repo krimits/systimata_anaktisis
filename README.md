@@ -20,6 +20,6 @@
 2. Αντιγράψτε τα `wn_s_nouns.pl` και `wn_s_verbs.pl` στον φάκελο `config/analysis` του Elasticsearch.
 3. Ξεκινήστε το Elasticsearch στο `http://localhost:9200`, χωρίς έλεγχο ταυτότητας.
 4. Στο notebook, ορίστε στο `TREC_EVAL` τη διαδρομή του trec_eval (π.χ. `trec_eval.exe`).
-5. Εκτελέστε όλα τα κελιά του `phase2/phase2_solution.ipynb`. Χρειάζεται περίπου ένα λεπτό.
+5. Εκτελέστε όλα τα κελιά του `phase2/phase2_solution.ipynb`. Χρειάζεται λίγα λεπτά.
 
 Δοκιμάστηκε σε Elasticsearch 8.19.25 και 9.5.7, με τα ίδια αποτελέσματα.
